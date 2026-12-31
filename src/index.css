@@ -23,8 +23,14 @@ body { margin: 0; min-width: 320px; background: #f1f3f7; }
 .app-shell header {
   background: rgba(8, 27, 68, .97) !important;
   border-color: rgba(168, 135, 73, .42) !important;
+  color: #f8fafc;
 }
-.app-shell header button { color: inherit; }
+.app-shell header button {
+  color: #f8fafc !important;
+}
+.app-shell header button:hover {
+  color: #ffffff !important;
+}
 .app-shell header nav { background: rgba(255,255,255,.055) !important; }
 
 /* Existing technology/globe artwork, used only in the hero area. */
@@ -67,6 +73,19 @@ body { margin: 0; min-width: 320px; background: #f1f3f7; }
 }
 .app-shell button[class*="from-amber-500"]:hover,
 .app-shell button[class*="bg-amber-400"]:hover { background: #876a3b !important; }
+
+/* Ensure secondary / filter / cancel buttons on light canvas stay visible */
+.app-shell main button[class*="bg-white/5"],
+.app-shell main button[class*="bg-white/10"] {
+  background: #ffffff !important;
+  color: #17264b !important;
+  border-color: #cbd3df !important;
+}
+.app-shell main button[class*="bg-white/5"]:hover,
+.app-shell main button[class*="bg-white/10"]:hover {
+  background: #e9edf5 !important;
+  color: #081b44 !important;
+}
 
 /* Calm canvas and cards; preserve the original component geometry. */
 .app-shell main { color: #17264b; }
