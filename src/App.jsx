@@ -498,7 +498,7 @@ export default function App() {
                 <span className="text-amber-400">TECH</span>
               </div>
               <div className="hidden sm:block text-[10px] font-semibold tracking-wider uppercase text-amber-300/80 mt-0.5">
-                Dream • Build • Lead
+                Accept Her • CHallenge Her • Expect Her
               </div>
             </div>
           </button>
