@@ -1297,9 +1297,9 @@ export default function App() {
       <footer className="border-t border-amber-400/20 bg-[#060F2F]/90 py-6 mt-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-blue-200/75">
           <p>
-            © 2026 <span className="font-bold text-amber-300">HER IN TECH</span> • React/JSX Demo
+            © 2027 <span className="font-bold text-amber-300">HER IN TECH</span> • By Ametellah
           </p>
-          <p>Unified Navy & Gold Theme • Responsive Community Platform</p>
+          <p>From Her for All </p>
         </div>
       </footer>
     </div>
